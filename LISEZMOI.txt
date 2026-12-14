@@ -1,0 +1,29 @@
+SYNCHRONIE — faire rejoindre les téléphones (QR codes)
+
+=== OPTION A : en classe, sur le même Wi-Fi (gratuit, sans compte) ===
+Prérequis : Node.js sur l'ordinateur de l'animateur (https://nodejs.org).
+
+1. Dézipper, ouvrir un terminal dans le dossier.
+2. npm install      (une seule fois)
+3. npm start
+4. Sur l'ordinateur projeté : ouvrir http://localhost:8080 -> "Ouvrir l'écran maître".
+5. Cliquer "QR codes pour rejoindre" : 4 QR codes s'affichent, un par groupe.
+   Chaque étudiant scanne le code de sa couleur avec l'appareil photo :
+   son téléphone arrive directement dans le bon groupe, déjà synchronisé.
+6. Tous les téléphones doivent être sur le MÊME Wi-Fi que l'ordinateur.
+   Si le Wi-Fi de l'école bloque les appareils entre eux (fréquent) :
+   activer le partage de connexion d'un téléphone et y connecter l'ordinateur + tous les téléphones.
+   Sur Windows : accepter la demande du pare-feu pour Node.js (réseaux privés).
+7. Premier toucher sur un pad = activation du son (règle des navigateurs mobiles).
+
+=== OPTION B : en ligne, chacun avec ses données mobiles ===
+Plus besoin du même Wi-Fi. Exemple avec Render (offre gratuite) :
+1. Mettre ce dossier dans un dépôt GitHub.
+2. Sur render.com : New > Web Service > choisir le dépôt.
+   Build command : npm install    Start command : npm start
+3. Render donne une adresse https://xxxx.onrender.com : l'ouvrir sur l'ordinateur projeté.
+   Les QR codes pointent automatiquement vers cette adresse.
+Remarque : l'offre gratuite s'endort après inactivité ; ouvrir la page 2 minutes avant la séance.
+Autre hébergeur : définir la variable PUBLIC_URL avec l'adresse publique.
+
+Sans serveur, index.html fonctionne toujours seul (même code, même tempo, même durée sur chaque appareil).
